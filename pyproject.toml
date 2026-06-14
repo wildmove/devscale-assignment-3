@@ -1,0 +1,17 @@
+[project]
+name = "find-recipe"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.18.0",
+    "apify-client>=1.10.0",
+    "celery>=5.6.0",
+    "fastapi>=0.115.0",
+    "make>=0.1.6.post2",
+    "openai>=1.50.0",
+    "pydantic-settings>=2.4.0",
+    "redis>=5.1.0",
+    "scalar-fastapi>=1.8.0",
+    "sqlmodel>=0.0.22",
+    "uvicorn>=0.30.0",
+]
